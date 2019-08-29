@@ -13,7 +13,7 @@ Kör de här i etc/apache2/
 * sudo service apache2 rastart 
 
 Flytta till /mods/available
-kör sudo nano php77.2.conf
+kör sudo nano php7.2.conf
 
 * surfa in på localhost
 * localhost/~ANVÄNDARNAMN
