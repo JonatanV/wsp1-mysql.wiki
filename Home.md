@@ -41,3 +41,8 @@ för att göra en ny databas
 
     alter table test add body varchar(255) not null;
 
+* Visar table test
+
+    describe 'namn'
+ 
+
