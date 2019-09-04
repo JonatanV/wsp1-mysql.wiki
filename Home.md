@@ -37,8 +37,7 @@ för att göra en ny databas
 
     create table 'namn'(id int unsigned auto_increment, primary key (id)) engine=innodb;
 
-
-skapar en ändring i table
+* skapar en ändring i table
 
     alter table test add body varchar(255) not null;
 
