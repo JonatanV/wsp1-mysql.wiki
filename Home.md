@@ -87,7 +87,7 @@ för att göra en ny databas
    
     alter table tweet add created_at timestamp NULL, add updated_at timestamp NULL;
 
-    
+OBS när man ska göra flera klmuner på en gång så kan man dela upp det man lägger till någre i create kommandot ochsedan alter och lägger till fler så att det blir lättare att felsöka om det blir fel    
     
 
 
