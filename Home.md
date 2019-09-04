@@ -56,5 +56,41 @@ för att göra en ny databas
     | body  | varchar(255)     | NO   |     | NULL    |                |
     +-------+------------------+------+-----+---------+----------------+
 
+## LÄgger till en rad i table
+    
+    insert into test (body) values ("Hello");
+
+## Visar det som finns i table 
+    
+    describe 'test';
+
+## sätter in något i tablet
+    
+    insert into test (body) values ("Hello");
+
+## klop
+
+    +------------+------------------+------+-----+---------+----------------+
+    | Field      | Type             | Null | Key | Default | Extra          |
+    +------------+------------------+------+-----+---------+----------------+
+    | id         | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+    | body       | varchar(140)     | NO   |     | NULL    |                |
+    | created_at | timestamp        | YES  |     | NULL    |                |
+     | updated_at | timestamp        | YES  |     | NULL    |                |
+    +------------+------------------+------+-----+---------+----------------+
+
+## skapar ett table som heter tweet och i tweet finns det två kolumner
+   
+    create table tweet(id int unsigned auto_increment, body varchar(140)not null, primary key(id)) engine=innodb;
+ 
+## Ändrar i ett table och lägger till två kolumner 
+   
+    alter table tweet add created_at timestamp NULL, add updated_at timestamp NULL;
+
+    
+    
+
+
+
  
 
