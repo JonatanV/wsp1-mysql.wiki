@@ -28,3 +28,12 @@ kör sudo nano php7.2.conf
 * Datbas
     tables
         columns
+            rows
+för att göra en ny databas 
+
+    create database namn;
+
+
+
+int unsigned
+auto_increment ptimary
