@@ -33,26 +33,28 @@ för att göra en ny databas
 
     create database namn;
 
-* skapar ett table
+## skapar ett table
+
 
     create table 'namn'(id int unsigned auto_increment, primary key (id)) engine=innodb;
 
-* skapar en ändring i table
+
+ ## skapar en ändring i table
+
 
     alter table test add body varchar(255) not null;
 
-* Visar table test
+
+## Visar table test
 
     describe 'namn'
 
-+-------+------------------+------+-----+---------+----------------+
-| Field | Type             | Null | Key | Default | Extra          |
-+-------+------------------+------+-----+---------+----------------+
-
-| id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
-
-| body  | varchar(255)     | NO   |     | NULL    |                |
-+-------+------------------+------+-----+---------+----------------+
+    +-------+------------------+------+-----+---------+----------------+
+    | Field | Type             | Null | Key | Default | Extra          |
+    +-------+------------------+------+-----+---------+----------------+
+    | id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+    | body  | varchar(255)     | NO   |     | NULL    |                |
+    +-------+------------------+------+-----+---------+----------------+
 
  
 
