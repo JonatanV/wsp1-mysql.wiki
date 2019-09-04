@@ -76,7 +76,7 @@ för att göra en ny databas
     | id         | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
     | body       | varchar(140)     | NO   |     | NULL    |                |
     | created_at | timestamp        | YES  |     | NULL    |                |
-     | updated_at | timestamp        | YES  |     | NULL    |                |
+    | updated_at | timestamp        | YES  |     | NULL    |                |
     +------------+------------------+------+-----+---------+----------------+
 
 ## skapar ett table som heter tweet och i tweet finns det två kolumner
